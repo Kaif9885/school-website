@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/271c5879-1ed0-4106-9b6c-a10b8
 3. Run the app:
    `npm run dev`
 # school-website.
+# school-website

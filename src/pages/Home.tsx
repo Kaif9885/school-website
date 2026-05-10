@@ -25,14 +25,14 @@ const facilities = [
 
 const testimonials = [
   {
-    name: "Sarah Johnson",
+    name: "Rohan Mehta",
     role: "Parent",
     text: "The individual attention my child receives at Glorious High-Tech is remarkable. The teachers are truly dedicated.",
     image: "/img/parent1.jpg",
     rating: 5,
   },
   {
-    name: "Michael Chen",
+    name: "Yuvraj Sharma",
     role: "Alumni",
     text: "Glorious High-Tech prepared me perfectly for university. The academic rigor and community were life-changing.",
     image: "/img/alumni1.jpg",
@@ -46,7 +46,7 @@ const testimonials = [
     rating: 4,
   },
   {
-    name: "Anjali Sharma",
+    name: "Zubair Khan",
     role: "Parent",
     text: "A very supportive environment for kids. My daughter has shown significant improvement in her confidence.",
     image: "/img/parent3.jpg",

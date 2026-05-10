@@ -95,7 +95,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h3 className="font-bold text-amazon-dark mb-2">Our Location</h3>
-                      <p className="text-gray-600 text-sm">Rosera, Samastipur, Bihar - 848210</p>
+                      <p className="text-gray-600 text-sm">Aranda, Hasanpura, Bihar - 841236</p>
                     </div>
                   </CardContent>
                 </Card>

@@ -12,7 +12,7 @@ const staff = [
   { name: "Mr. Waseem Akram", role: "Director", image: "/img/director.jpg" },
   { name: "Mr. Md Naseem", role: "Principal", image: "/img/robert.jpg" },
   { name: "Mr. Tabrej Alam", role: "Vice Principal", image: "/img/sarah.jpg" },
-  { name: "Mr. Meraj sir", role: "M Director", image: "/img/mdirector.jpg" },
+  { name: "Mr. Mohammad Meraj", role: "Managing Director", image: "/img/mdirector.jpg" },
 ];
 
 export default function About() {

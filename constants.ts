@@ -5,6 +5,10 @@ export const SCHOOL_CONTACT = {
   ],
   phones: [
     "+91 9097404626",
+    "+91 8873794381",
+    "+91 9708849817",
+    "+91 9122419838",
+
     
   ],
   address: "Aranda, Hasanpura, Bihar - 841236",
@@ -17,5 +21,5 @@ export const SCHOOL_CONTACT = {
   },
   // In the future, you can put your Formspree ID here to receive emails
   // Get one for free at https://formspree.io
-  formspreeId: "your-id-here" 
+  formspreeId: "https://formspree.io/f/mlgzjwrl" 
 };
